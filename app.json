@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "Chroma",
+    "slug": "chroma",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.jpg",
+      "resizeMode": "cover",
+      "backgroundColor": "#000000"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "icon": "./assets/icon.png",
+      "splash": {
+        "image": "./assets/splash.jpg",
+        "resizeMode": "cover",
+        "backgroundColor": "#000000"
+      },
+      "supportsTablet": true,
+      "bundleIdentifier": "com.chroma.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Chroma needs access to your camera to take photos.",
+        "NSPhotoLibraryUsageDescription": "Chroma needs access to your photo library to select photos."
+      }
+    },
+    "android": {
+      "icon": "./assets/icon.png",
+      "splash": {
+        "image": "./assets/splash.jpg",
+        "resizeMode": "cover",
+        "backgroundColor": "#000000"
+      },
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#000000"
+      },
+      "package": "com.chroma.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {},
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Chroma needs access to your photos to select images."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "3a828ef0-27f9-4fef-a0bb-989f8a951433"
+      }
+    }
+  }
+}
